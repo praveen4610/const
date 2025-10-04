@@ -1,4 +1,4 @@
 let a = 4
-let c = 6
-const m = a+c
+let d = 6
+const m = a+d
 consle.log(m)
